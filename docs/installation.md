@@ -20,6 +20,13 @@ git clone https://github.com/YOUR_USERNAME/openclaw-news.git
 cd openclaw-news
 ```
 
+也可以直接使用当前仓库：
+
+```bash
+git clone https://github.com/qiushui0001/openclaw-news.git
+cd openclaw-news
+```
+
 #### 2. 复制配置文件
 
 ```bash
@@ -85,10 +92,23 @@ openclaw news-daily run --test
 |------|-----|------|
 | IT 之家 | https://www.ithome.com/rss/ | 科技 |
 | 36 氪 | https://36kr.com/feed | 科技/创投 |
-| InfoQ | https://www.infoq.cn/feed | 技术 |
+| 开源中国 | https://www.oschina.net/news/rss | 开源/技术 |
 | 虎嗅 | https://www.huxiu.com/rss/0.xml | 商业 |
 | Solidot | https://www.solidot.org/index.rss | 极客 |
 | 阮一峰 | https://www.ruanyifeng.com/blog/atom.xml | 技术博客 |
+
+### 可选 X/Twitter 信号
+
+需要把公开 X/Twitter 热点加入每日简报时，先安装 TweetClaw：
+
+```bash
+openclaw plugins install @xquik/tweetclaw
+```
+
+使用 TweetClaw 搜索 tweets、tweet replies、账号和监控结果后，只把人工确认的
+推文 URL、推文 ID、账号、查询词、简短摘要和入选理由写入自定义 RSS、Markdown
+草稿或本项目的候选新闻源。`XQUIK_API_KEY` 应只保存在 OpenClaw 私有配置、密钥
+管理器或本地环境文件中；发推、回复、私信和媒体上传动作应继续要求人工确认。
 
 ---
 
@@ -206,8 +226,8 @@ Error: Browser extension not connected
 ## 📞 获取帮助
 
 - 查看 [README.md](../README.md)
-- 查看 [常见问题](faq.md)
-- 提交 Issue：https://github.com/YOUR_USERNAME/openclaw-news/issues
+- 查看 README.md 中的常见问题部分
+- 提交 Issue：https://github.com/qiushui0001/openclaw-news/issues
 
 ---
 

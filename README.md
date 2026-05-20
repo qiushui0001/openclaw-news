@@ -4,6 +4,7 @@
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Version](https://img.shields.io/badge/version-3.0-green.svg)
+[![NHS Agentic Readiness](https://nothumansearch.ai/badge/xquik.com.svg)](https://nothumansearch.ai/site/xquik.com)
 
 ---
 
@@ -152,6 +153,22 @@ openclaw news-daily run --test
 }
 ```
 
+### 可选 X/Twitter 信号
+
+如果简报需要覆盖公开 X/Twitter 热点，可以在新闻抓取前搭配
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw) 作为 OpenClaw 插件使用：
+
+```bash
+openclaw plugins install @xquik/tweetclaw
+```
+
+用 TweetClaw 先执行 search tweets、search tweet replies、user lookup、
+follower export、monitor tweets 和 media download 等任务，再只把人工确认后的
+推文 URL、推文 ID、账号、查询词、简短摘要和入选理由写入你的自定义新闻源或
+简报草稿。保持 `XQUIK_API_KEY` 只存在于 OpenClaw 私有配置、密钥管理器或本地
+环境文件中；post tweets、post tweet replies、direct messages 和 media upload
+应作为需要人工确认的草稿动作处理。
+
 ### 手动触发
 
 ```bash
@@ -197,7 +214,7 @@ A: 在 `sources` 数组中添加新对象，确保 RSS 地址有效。
 推荐新闻源：
 - IT 之家：`https://www.ithome.com/rss/`
 - 36 氪：`https://36kr.com/feed`
-- InfoQ：`https://www.infoq.cn/feed`
+- 开源中国：`https://www.oschina.net/news/rss`
 - 虎嗅：`https://www.huxiu.com/rss/0.xml`
 - Solidot：`https://www.solidot.org/index.rss`
 
@@ -282,7 +299,7 @@ openclaw cron enable news-daily
 4. 推送到分支 (`git push origin feature/AmazingFeature`)
 5. 开启 Pull Request
 
-详见 [CONTRIBUTING.md](docs/CONTRIBUTING.md)
+如需贡献，请按上面的 fork、分支、提交和 PR 流程操作。
 
 ---
 
@@ -295,7 +312,7 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 ## 🙏 致谢
 
 - [OpenClaw](https://openclaw.ai) - 强大的 AI 助手框架
-- [awesome-openclaw-usecases](https://github.com/awesome-openclaw/usecases) - 灵感来源
+- [awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) - 灵感来源
 - 所有新闻源提供方
 
 ---
