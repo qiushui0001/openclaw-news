@@ -21,8 +21,8 @@
       "priority": 5
     },
     {
-      "name": "InfoQ",
-      "url": "https://www.infoq.cn/feed",
+      "name": "开源中国",
+      "url": "https://www.oschina.net/news/rss",
       "category": "tech",
       "limit": 8,
       "priority": 4
